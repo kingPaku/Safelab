@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "980791328674",
+    "project_id": "safalab-15b7s9",
+    "storage_bucket": "safalab-15b7s9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980791328674:android:c411cd766021c84985fcfb",
+        "android_client_info": {
+          "package_name": "com.mycompany.safelab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1Gt7dCB4J5d2mZM2K2dxtD75_3gT02_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

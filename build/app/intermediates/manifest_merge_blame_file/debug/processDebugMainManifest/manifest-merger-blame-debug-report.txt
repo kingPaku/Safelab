@@ -1,0 +1,570 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mycompany.safelab"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10    <!--
+11         Flutter needs it to communicate with the running application
+12         to allow setting breakpoints, to provide hot reload, etc.
+13    -->
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:4:5-66
+14-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:4:22-64
+15    <uses-permission
+15-->[:file_picker] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\file_picker\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-9:38
+16        android:name="android.permission.READ_EXTERNAL_STORAGE"
+16-->[:file_picker] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\file_picker\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:9-64
+17        android:maxSdkVersion="32" />
+17-->[:file_picker] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\file_picker\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:9-35
+18
+19    <queries>
+19-->[:file_picker] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\file_picker\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:5-17:15
+20        <intent>
+20-->[:file_picker] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\file_picker\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:9-16:18
+21            <action android:name="android.intent.action.GET_CONTENT" />
+21-->[:file_picker] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\file_picker\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:13-72
+21-->[:file_picker] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\file_picker\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:21-69
+22
+23            <data android:mimeType="*/*" />
+23-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:17-77
+24        </intent>
+25    </queries>
+26
+27    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+27-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:26:5-79
+27-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:26:22-76
+28    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+28-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5211433c783d8b4f4ca201a0715ded04\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+28-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5211433c783d8b4f4ca201a0715ded04\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+29
+30    <permission
+30-->[androidx.core:core:1.13.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5bec224487a9b3ad8934297ad603df52\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+31        android:name="com.mycompany.safelab.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.13.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5bec224487a9b3ad8934297ad603df52\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.13.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5bec224487a9b3ad8934297ad603df52\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.mycompany.safelab.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.13.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5bec224487a9b3ad8934297ad603df52\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.13.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5bec224487a9b3ad8934297ad603df52\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+35
+36    <application
+36-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:7:5-62:19
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.13.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\5bec224487a9b3ad8934297ad603df52\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+38        android:debuggable="true"
+39        android:extractNativeLibs="false"
+40        android:icon="@mipmap/ic_launcher"
+40-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:10:9-43
+41        android:label="safelab"
+41-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:8:9-32
+42        android:requestLegacyExternalStorage="true" >
+42-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:11:9-52
+43        <activity
+43-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:13:9-51:20
+44            android:name="com.mycompany.safelab.MainActivity"
+44-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:14:13-41
+45            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+45-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:18:13-163
+46            android:exported="true"
+46-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:15:13-36
+47            android:hardwareAccelerated="true"
+47-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:19:13-47
+48            android:launchMode="singleTop"
+48-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:16:13-43
+49            android:theme="@style/LaunchTheme"
+49-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:17:13-47
+50            android:windowSoftInputMode="adjustResize" >
+50-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:20:13-55
+51
+52            <!--
+53                 Specifies an Android theme to apply to this Activity as soon as
+54                 the Android process has started. This theme is visible to the user
+55                 while the Flutter UI initializes. After that, this theme continues
+56                 to determine the Window background behind the Flutter UI.
+57            -->
+58            <meta-data
+58-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:25:13-28:17
+59                android:name="io.flutter.embedding.android.NormalTheme"
+59-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:26:15-70
+60                android:resource="@style/NormalTheme" />
+60-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:27:15-52
+61            <!--
+62                 Displays an Android View that continues showing the launch screen
+63                 Drawable until Flutter paints its first frame, then this splash
+64                 screen fades out. A splash screen is useful to avoid any visual
+65                 gap between the end of Android's launch screen and the painting of
+66                 Flutter's first frame.
+67            -->
+68            <meta-data
+68-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:34:13-37:17
+69                android:name="io.flutter.embedding.android.SplashScreenDrawable"
+69-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:35:15-79
+70                android:resource="@drawable/launch_background" />
+70-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:36:15-61
+71
+72            <intent-filter>
+72-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:38:13-41:29
+73                <action android:name="android.intent.action.MAIN" />
+73-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:39:17-68
+73-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:39:25-66
+74
+75                <category android:name="android.intent.category.LAUNCHER" />
+75-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:40:17-76
+75-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:40:27-74
+76            </intent-filter>
+77            <!-- Deep linking -->
+78            <meta-data
+78-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:43:13-90
+79                android:name="flutter_deeplinking_enabled"
+79-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:43:24-66
+80                android:value="true" />
+80-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:43:67-87
+81
+82            <intent-filter android:autoVerify="true" >
+82-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:44:13-49:29
+82-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:44:28-53
+83                <action android:name="android.intent.action.VIEW" />
+83-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:45:17-69
+83-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:45:25-66
+84
+85                <category android:name="android.intent.category.DEFAULT" />
+85-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:46:17-76
+85-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:46:27-73
+86                <category android:name="android.intent.category.BROWSABLE" />
+86-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:47:17-78
+86-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:47:27-75
+87
+88                <data
+88-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:17-77
+89                    android:host="safelab.com"
+89-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:48-74
+90                    android:scheme="safelab" />
+90-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:23-47
+91            </intent-filter>
+92        </activity>
+93
+94        <!--
+95             Don't delete the meta-data below.
+96             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+97        -->
+98        <meta-data
+98-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:55:9-57:33
+99            android:name="flutterEmbedding"
+99-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:56:13-44
+100            android:value="2" />
+100-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:57:13-30
+101
+102        <service
+102-->[:cloud_firestore] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\cloud_firestore\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:9-12:19
+103            android:name="com.google.firebase.components.ComponentDiscoveryService"
+103-->[:cloud_firestore] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\cloud_firestore\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:18-89
+104            android:directBootAware="true"
+104-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+105            android:exported="false" >
+105-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:68:13-37
+106            <meta-data
+106-->[:cloud_firestore] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\cloud_firestore\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-11:85
+107                android:name="com.google.firebase.components:io.flutter.plugins.firebase.firestore.FlutterFirebaseFirestoreRegistrar"
+107-->[:cloud_firestore] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\cloud_firestore\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:17-134
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[:cloud_firestore] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\cloud_firestore\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:17-82
+109            <meta-data
+109-->[:firebase_auth] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_auth\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-11:85
+110                android:name="com.google.firebase.components:io.flutter.plugins.firebase.auth.FlutterFirebaseAuthRegistrar"
+110-->[:firebase_auth] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_auth\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:17-124
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[:firebase_auth] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_auth\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:17-82
+112            <meta-data
+112-->[:firebase_performance] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_performance\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:13-13:85
+113                android:name="com.google.firebase.components:io.flutter.plugins.firebase.performance.FlutterFirebaseAppRegistrar"
+113-->[:firebase_performance] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_performance\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:17-130
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[:firebase_performance] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_performance\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:17-82
+115            <meta-data
+115-->[:firebase_core] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_core\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-11:85
+116                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+116-->[:firebase_core] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_core\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:17-124
+117                android:value="com.google.firebase.components.ComponentRegistrar" />
+117-->[:firebase_core] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\firebase_core\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:17-82
+118            <meta-data
+118-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:69:13-71:85
+119                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+119-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:70:17-109
+120                android:value="com.google.firebase.components.ComponentRegistrar" />
+120-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:71:17-82
+121            <meta-data
+121-->[com.google.firebase:firebase-firestore:25.1.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\bf1f74bd5241c2df2093872ed48ea7dd\transformed\jetified-firebase-firestore-25.1.3\AndroidManifest.xml:17:13-19:85
+122                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+122-->[com.google.firebase:firebase-firestore:25.1.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\bf1f74bd5241c2df2093872ed48ea7dd\transformed\jetified-firebase-firestore-25.1.3\AndroidManifest.xml:18:17-122
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.firebase:firebase-firestore:25.1.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\bf1f74bd5241c2df2093872ed48ea7dd\transformed\jetified-firebase-firestore-25.1.3\AndroidManifest.xml:19:17-82
+124            <meta-data
+124-->[com.google.firebase:firebase-firestore:25.1.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\bf1f74bd5241c2df2093872ed48ea7dd\transformed\jetified-firebase-firestore-25.1.3\AndroidManifest.xml:20:13-22:85
+125                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+125-->[com.google.firebase:firebase-firestore:25.1.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\bf1f74bd5241c2df2093872ed48ea7dd\transformed\jetified-firebase-firestore-25.1.3\AndroidManifest.xml:21:17-111
+126                android:value="com.google.firebase.components.ComponentRegistrar" />
+126-->[com.google.firebase:firebase-firestore:25.1.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\bf1f74bd5241c2df2093872ed48ea7dd\transformed\jetified-firebase-firestore-25.1.3\AndroidManifest.xml:22:17-82
+127            <meta-data
+127-->[com.google.firebase:firebase-perf:21.0.5] C:\Users\LICORNE\.gradle\caches\8.12\transforms\d3481610a99ac206f3866f6969fa4cd8\transformed\jetified-firebase-perf-21.0.5\AndroidManifest.xml:14:13-16:85
+128                android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar"
+128-->[com.google.firebase:firebase-perf:21.0.5] C:\Users\LICORNE\.gradle\caches\8.12\transforms\d3481610a99ac206f3866f6969fa4cd8\transformed\jetified-firebase-perf-21.0.5\AndroidManifest.xml:15:17-112
+129                android:value="com.google.firebase.components.ComponentRegistrar" />
+129-->[com.google.firebase:firebase-perf:21.0.5] C:\Users\LICORNE\.gradle\caches\8.12\transforms\d3481610a99ac206f3866f6969fa4cd8\transformed\jetified-firebase-perf-21.0.5\AndroidManifest.xml:16:17-82
+130            <meta-data
+130-->[com.google.firebase:firebase-perf:21.0.5] C:\Users\LICORNE\.gradle\caches\8.12\transforms\d3481610a99ac206f3866f6969fa4cd8\transformed\jetified-firebase-perf-21.0.5\AndroidManifest.xml:17:13-19:85
+131                android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar"
+131-->[com.google.firebase:firebase-perf:21.0.5] C:\Users\LICORNE\.gradle\caches\8.12\transforms\d3481610a99ac206f3866f6969fa4cd8\transformed\jetified-firebase-perf-21.0.5\AndroidManifest.xml:18:17-109
+132                android:value="com.google.firebase.components.ComponentRegistrar" />
+132-->[com.google.firebase:firebase-perf:21.0.5] C:\Users\LICORNE\.gradle\caches\8.12\transforms\d3481610a99ac206f3866f6969fa4cd8\transformed\jetified-firebase-perf-21.0.5\AndroidManifest.xml:19:17-82
+133            <meta-data
+133-->[com.google.firebase:firebase-config:22.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\c84b206f12a979c2a56b11832f0d47e7\transformed\jetified-firebase-config-22.1.0\AndroidManifest.xml:29:13-31:85
+134                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+134-->[com.google.firebase:firebase-config:22.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\c84b206f12a979c2a56b11832f0d47e7\transformed\jetified-firebase-config-22.1.0\AndroidManifest.xml:30:17-128
+135                android:value="com.google.firebase.components.ComponentRegistrar" />
+135-->[com.google.firebase:firebase-config:22.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\c84b206f12a979c2a56b11832f0d47e7\transformed\jetified-firebase-config-22.1.0\AndroidManifest.xml:31:17-82
+136            <meta-data
+136-->[com.google.firebase:firebase-config:22.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\c84b206f12a979c2a56b11832f0d47e7\transformed\jetified-firebase-config-22.1.0\AndroidManifest.xml:32:13-34:85
+137                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+137-->[com.google.firebase:firebase-config:22.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\c84b206f12a979c2a56b11832f0d47e7\transformed\jetified-firebase-config-22.1.0\AndroidManifest.xml:33:17-117
+138                android:value="com.google.firebase.components.ComponentRegistrar" />
+138-->[com.google.firebase:firebase-config:22.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\c84b206f12a979c2a56b11832f0d47e7\transformed\jetified-firebase-config-22.1.0\AndroidManifest.xml:34:17-82
+139            <meta-data
+139-->[com.google.firebase:firebase-sessions:2.0.7] C:\Users\LICORNE\.gradle\caches\8.12\transforms\377e82b845933f822944e9a7cc6d6628\transformed\jetified-firebase-sessions-2.0.7\AndroidManifest.xml:29:13-31:85
+140                android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+140-->[com.google.firebase:firebase-sessions:2.0.7] C:\Users\LICORNE\.gradle\caches\8.12\transforms\377e82b845933f822944e9a7cc6d6628\transformed\jetified-firebase-sessions-2.0.7\AndroidManifest.xml:30:17-117
+141                android:value="com.google.firebase.components.ComponentRegistrar" />
+141-->[com.google.firebase:firebase-sessions:2.0.7] C:\Users\LICORNE\.gradle\caches\8.12\transforms\377e82b845933f822944e9a7cc6d6628\transformed\jetified-firebase-sessions-2.0.7\AndroidManifest.xml:31:17-82
+142            <meta-data
+142-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\a8891f9d2a09b3dc4e7e4b4e4e09d17d\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+143                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+143-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\a8891f9d2a09b3dc4e7e4b4e4e09d17d\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+144                android:value="com.google.firebase.components.ComponentRegistrar" />
+144-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\a8891f9d2a09b3dc4e7e4b4e4e09d17d\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+145            <meta-data
+145-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\a8891f9d2a09b3dc4e7e4b4e4e09d17d\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+146                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+146-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\a8891f9d2a09b3dc4e7e4b4e4e09d17d\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+147                android:value="com.google.firebase.components.ComponentRegistrar" />
+147-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\a8891f9d2a09b3dc4e7e4b4e4e09d17d\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+148            <meta-data
+148-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\100066a2ceb53afa2ce14481dd0efeba\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+149                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+149-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\100066a2ceb53afa2ce14481dd0efeba\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+150                android:value="com.google.firebase.components.ComponentRegistrar" />
+150-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\100066a2ceb53afa2ce14481dd0efeba\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+151            <meta-data
+151-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+152                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+152-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+153                android:value="com.google.firebase.components.ComponentRegistrar" />
+153-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+154            <meta-data
+154-->[com.google.firebase:firebase-abt:21.1.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\e16e364cbb2b9cda429c9655d8fd8470\transformed\jetified-firebase-abt-21.1.1\AndroidManifest.xml:12:13-14:85
+155                android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+155-->[com.google.firebase:firebase-abt:21.1.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\e16e364cbb2b9cda429c9655d8fd8470\transformed\jetified-firebase-abt-21.1.1\AndroidManifest.xml:13:17-109
+156                android:value="com.google.firebase.components.ComponentRegistrar" />
+156-->[com.google.firebase:firebase-abt:21.1.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\e16e364cbb2b9cda429c9655d8fd8470\transformed\jetified-firebase-abt-21.1.1\AndroidManifest.xml:14:17-82
+157            <meta-data
+157-->[com.google.firebase:firebase-datatransport:19.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3384a61caf8192607e23fddef91aad23\transformed\jetified-firebase-datatransport-19.0.0\AndroidManifest.xml:25:13-27:85
+158                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+158-->[com.google.firebase:firebase-datatransport:19.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3384a61caf8192607e23fddef91aad23\transformed\jetified-firebase-datatransport-19.0.0\AndroidManifest.xml:26:17-115
+159                android:value="com.google.firebase.components.ComponentRegistrar" />
+159-->[com.google.firebase:firebase-datatransport:19.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3384a61caf8192607e23fddef91aad23\transformed\jetified-firebase-datatransport-19.0.0\AndroidManifest.xml:27:17-82
+160        </service>
+161
+162        <activity
+162-->[:url_launcher_android] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\url_launcher_android\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:9-11:74
+163            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+163-->[:url_launcher_android] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\url_launcher_android\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-74
+164            android:exported="false"
+164-->[:url_launcher_android] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\url_launcher_android\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:13-37
+165            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+165-->[:url_launcher_android] C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\build\url_launcher_android\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:13-71
+166        <activity
+166-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:29:9-46:20
+167            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+167-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:30:13-80
+168            android:excludeFromRecents="true"
+168-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:31:13-46
+169            android:exported="true"
+169-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:32:13-36
+170            android:launchMode="singleTask"
+170-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:33:13-44
+171            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+171-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:34:13-72
+172            <intent-filter>
+172-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:35:13-45:29
+173                <action android:name="android.intent.action.VIEW" />
+173-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:45:17-69
+173-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:45:25-66
+174
+175                <category android:name="android.intent.category.DEFAULT" />
+175-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:46:17-76
+175-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:46:27-73
+176                <category android:name="android.intent.category.BROWSABLE" />
+176-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:47:17-78
+176-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:47:27-75
+177
+178                <data
+178-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:17-77
+179                    android:host="firebase.auth"
+179-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:48-74
+180                    android:path="/"
+181                    android:scheme="genericidp" />
+181-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:23-47
+182            </intent-filter>
+183        </activity>
+184        <activity
+184-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:47:9-64:20
+185            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+185-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:48:13-79
+186            android:excludeFromRecents="true"
+186-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:49:13-46
+187            android:exported="true"
+187-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:50:13-36
+188            android:launchMode="singleTask"
+188-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:51:13-44
+189            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+189-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:52:13-72
+190            <intent-filter>
+190-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\fdba6c959d176386a0b697547f52d3a7\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:53:13-63:29
+191                <action android:name="android.intent.action.VIEW" />
+191-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:45:17-69
+191-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:45:25-66
+192
+193                <category android:name="android.intent.category.DEFAULT" />
+193-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:46:17-76
+193-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:46:27-73
+194                <category android:name="android.intent.category.BROWSABLE" />
+194-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:47:17-78
+194-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:47:27-75
+195
+196                <data
+196-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:17-77
+197                    android:host="firebase.auth"
+197-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:48-74
+198                    android:path="/"
+199                    android:scheme="recaptcha" />
+199-->C:\Users\LICORNE\Documents\Memoire me\Projet me\safelab\safelab\android\app\src\main\AndroidManifest.xml:48:23-47
+200            </intent-filter>
+201        </activity>
+202
+203        <uses-library
+203-->[androidx.window:window:1.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\af5df03cf5dd413ff4f38c91cecf4d0e\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+204            android:name="androidx.window.extensions"
+204-->[androidx.window:window:1.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\af5df03cf5dd413ff4f38c91cecf4d0e\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+205            android:required="false" />
+205-->[androidx.window:window:1.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\af5df03cf5dd413ff4f38c91cecf4d0e\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+206        <uses-library
+206-->[androidx.window:window:1.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\af5df03cf5dd413ff4f38c91cecf4d0e\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+207            android:name="androidx.window.sidecar"
+207-->[androidx.window:window:1.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\af5df03cf5dd413ff4f38c91cecf4d0e\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+208            android:required="false" />
+208-->[androidx.window:window:1.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\af5df03cf5dd413ff4f38c91cecf4d0e\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+209
+210        <service
+210-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+211            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+211-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+212            android:enabled="true"
+212-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+213            android:exported="false" >
+213-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+214            <meta-data
+214-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+215                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+215-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+216                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+216-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+217        </service>
+218
+219        <activity
+219-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+220            android:name="androidx.credentials.playservices.HiddenActivity"
+220-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+221            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+221-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+222            android:enabled="true"
+222-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+223            android:exported="false"
+223-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+224            android:fitsSystemWindows="true"
+224-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+225            android:theme="@style/Theme.Hidden" >
+225-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LICORNE\.gradle\caches\8.12\transforms\97c4ad553f2af389dd41544a8e795d2b\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+226        </activity>
+227        <activity
+227-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:23:9-27:75
+228            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+228-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:24:13-93
+229            android:excludeFromRecents="true"
+229-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:25:13-46
+230            android:exported="false"
+230-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:26:13-37
+231            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+231-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:27:13-72
+232        <!--
+233            Service handling Google Sign-In user revocation. For apps that do not integrate with
+234            Google Sign-In, this service will never be started.
+235        -->
+236        <service
+236-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:33:9-37:51
+237            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+237-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:34:13-89
+238            android:exported="true"
+238-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:35:13-36
+239            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+239-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:36:13-107
+240            android:visibleToInstantApps="true" />
+240-->[com.google.android.gms:play-services-auth:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\6a7d55dc9cfac93f9a408339829b9f3a\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:37:13-48
+241        <service
+241-->[com.google.firebase:firebase-sessions:2.0.7] C:\Users\LICORNE\.gradle\caches\8.12\transforms\377e82b845933f822944e9a7cc6d6628\transformed\jetified-firebase-sessions-2.0.7\AndroidManifest.xml:22:9-25:40
+242            android:name="com.google.firebase.sessions.SessionLifecycleService"
+242-->[com.google.firebase:firebase-sessions:2.0.7] C:\Users\LICORNE\.gradle\caches\8.12\transforms\377e82b845933f822944e9a7cc6d6628\transformed\jetified-firebase-sessions-2.0.7\AndroidManifest.xml:23:13-80
+243            android:enabled="true"
+243-->[com.google.firebase:firebase-sessions:2.0.7] C:\Users\LICORNE\.gradle\caches\8.12\transforms\377e82b845933f822944e9a7cc6d6628\transformed\jetified-firebase-sessions-2.0.7\AndroidManifest.xml:24:13-35
+244            android:exported="false" />
+244-->[com.google.firebase:firebase-sessions:2.0.7] C:\Users\LICORNE\.gradle\caches\8.12\transforms\377e82b845933f822944e9a7cc6d6628\transformed\jetified-firebase-sessions-2.0.7\AndroidManifest.xml:25:13-37
+245
+246        <provider
+246-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+247            android:name="com.google.firebase.provider.FirebaseInitProvider"
+247-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+248            android:authorities="com.mycompany.safelab.firebaseinitprovider"
+248-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+249            android:directBootAware="true"
+249-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+250            android:exported="false"
+250-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+251            android:initOrder="100" />
+251-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\0d32db7c7e28c6c91fe2e377e732dd03\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+252
+253        <activity
+253-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\2d27be470e465982d60aee658f0f29e6\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+254            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+254-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\2d27be470e465982d60aee658f0f29e6\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+255            android:exported="false"
+255-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\2d27be470e465982d60aee658f0f29e6\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+256            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+256-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\2d27be470e465982d60aee658f0f29e6\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+257
+258        <provider
+258-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\416d2e2df42923f71824af861f4e16a9\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+259            android:name="androidx.startup.InitializationProvider"
+259-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\416d2e2df42923f71824af861f4e16a9\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+260            android:authorities="com.mycompany.safelab.androidx-startup"
+260-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\416d2e2df42923f71824af861f4e16a9\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+261            android:exported="false" >
+261-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\416d2e2df42923f71824af861f4e16a9\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+262            <meta-data
+262-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\416d2e2df42923f71824af861f4e16a9\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+263                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+263-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\416d2e2df42923f71824af861f4e16a9\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+264                android:value="androidx.startup" />
+264-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\416d2e2df42923f71824af861f4e16a9\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+265            <meta-data
+265-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\26061a41dd3951838823231f85436b53\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+266                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+266-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\26061a41dd3951838823231f85436b53\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+267                android:value="androidx.startup" />
+267-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\26061a41dd3951838823231f85436b53\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+268            <meta-data
+268-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+269                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+269-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+270                android:value="androidx.startup" />
+270-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+271        </provider>
+272
+273        <meta-data
+273-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\124d4abda264b9cf8ccd085d3bb2befd\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+274            android:name="com.google.android.gms.version"
+274-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\124d4abda264b9cf8ccd085d3bb2befd\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+275            android:value="@integer/google_play_services_version" />
+275-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\124d4abda264b9cf8ccd085d3bb2befd\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+276
+277        <receiver
+277-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+278            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+278-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+279            android:directBootAware="false"
+279-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+280            android:enabled="true"
+280-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+281            android:exported="true"
+281-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+282            android:permission="android.permission.DUMP" >
+282-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+283            <intent-filter>
+283-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+284                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+284-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+284-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+285            </intent-filter>
+286            <intent-filter>
+286-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+287                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+287-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+287-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+288            </intent-filter>
+289            <intent-filter>
+289-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+290                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+290-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+290-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+291            </intent-filter>
+292            <intent-filter>
+292-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+293                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+293-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+293-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LICORNE\.gradle\caches\8.12\transforms\1f341f180f643145a14665df38c183d2\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+294            </intent-filter>
+295        </receiver>
+296
+297        <service
+297-->[com.google.android.datatransport:transport-backend-cct:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\948fedcaedd398dec703227b3532f43b\transformed\jetified-transport-backend-cct-3.2.0\AndroidManifest.xml:26:9-32:19
+298            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+298-->[com.google.android.datatransport:transport-backend-cct:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\948fedcaedd398dec703227b3532f43b\transformed\jetified-transport-backend-cct-3.2.0\AndroidManifest.xml:27:13-103
+299            android:exported="false" >
+299-->[com.google.android.datatransport:transport-backend-cct:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\948fedcaedd398dec703227b3532f43b\transformed\jetified-transport-backend-cct-3.2.0\AndroidManifest.xml:28:13-37
+300            <meta-data
+300-->[com.google.android.datatransport:transport-backend-cct:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\948fedcaedd398dec703227b3532f43b\transformed\jetified-transport-backend-cct-3.2.0\AndroidManifest.xml:29:13-31:39
+301                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+301-->[com.google.android.datatransport:transport-backend-cct:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\948fedcaedd398dec703227b3532f43b\transformed\jetified-transport-backend-cct-3.2.0\AndroidManifest.xml:30:17-94
+302                android:value="cct" />
+302-->[com.google.android.datatransport:transport-backend-cct:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\948fedcaedd398dec703227b3532f43b\transformed\jetified-transport-backend-cct-3.2.0\AndroidManifest.xml:31:17-36
+303        </service>
+304        <service
+304-->[com.google.android.datatransport:transport-runtime:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\45bf81305f2c0eb9d7a71b6727a805a7\transformed\jetified-transport-runtime-3.2.0\AndroidManifest.xml:24:9-28:19
+305            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+305-->[com.google.android.datatransport:transport-runtime:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\45bf81305f2c0eb9d7a71b6727a805a7\transformed\jetified-transport-runtime-3.2.0\AndroidManifest.xml:25:13-117
+306            android:exported="false"
+306-->[com.google.android.datatransport:transport-runtime:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\45bf81305f2c0eb9d7a71b6727a805a7\transformed\jetified-transport-runtime-3.2.0\AndroidManifest.xml:26:13-37
+307            android:permission="android.permission.BIND_JOB_SERVICE" >
+307-->[com.google.android.datatransport:transport-runtime:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\45bf81305f2c0eb9d7a71b6727a805a7\transformed\jetified-transport-runtime-3.2.0\AndroidManifest.xml:27:13-69
+308        </service>
+309
+310        <receiver
+310-->[com.google.android.datatransport:transport-runtime:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\45bf81305f2c0eb9d7a71b6727a805a7\transformed\jetified-transport-runtime-3.2.0\AndroidManifest.xml:30:9-32:40
+311            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+311-->[com.google.android.datatransport:transport-runtime:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\45bf81305f2c0eb9d7a71b6727a805a7\transformed\jetified-transport-runtime-3.2.0\AndroidManifest.xml:31:13-132
+312            android:exported="false" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+312-->[com.google.android.datatransport:transport-runtime:3.2.0] C:\Users\LICORNE\.gradle\caches\8.12\transforms\45bf81305f2c0eb9d7a71b6727a805a7\transformed\jetified-transport-runtime-3.2.0\AndroidManifest.xml:32:13-37
+313        <activity
+313-->[com.google.android.play:core-common:2.0.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3ce44d57b26d903baa84af1261c66920\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+314            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+314-->[com.google.android.play:core-common:2.0.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3ce44d57b26d903baa84af1261c66920\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:15:13-93
+315            android:exported="false"
+315-->[com.google.android.play:core-common:2.0.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3ce44d57b26d903baa84af1261c66920\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:16:13-37
+316            android:stateNotNeeded="true"
+316-->[com.google.android.play:core-common:2.0.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3ce44d57b26d903baa84af1261c66920\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:17:13-42
+317            android:theme="@style/Theme.PlayCore.Transparent" />
+317-->[com.google.android.play:core-common:2.0.3] C:\Users\LICORNE\.gradle\caches\8.12\transforms\3ce44d57b26d903baa84af1261c66920\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:18:13-62
+318    </application>
+319
+320</manifest>

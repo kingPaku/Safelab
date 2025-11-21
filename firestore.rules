@@ -1,0 +1,99 @@
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // === PUBLIC: clé publique HE de l’organisation ===
+    match /orgs/{orgId}/he/paillier_public {
+      allow read: if true;          // clé publique = publique
+      allow write: if false;
+    }
+
+    // === Orgs & labs : lecture pour utilisateurs authentifiés ===
+    match /orgs/{orgId} {
+      allow read: if request.auth != null;
+
+      match /labs/{labId} {
+        allow read: if request.auth != null;
+
+        // Ecriture des "stats" limitée aux lab_tech de leur org/lab
+        match /stats/{statId} {
+          allow create, update: if isLabTechFor(orgId, labId);
+          allow read: if request.auth != null && belongsToOrg(orgId);
+          allow delete: if false; // garde l'historique
+        }
+      }
+
+      // Profil utilisateur sous /orgs/{orgId}/users/{uid}
+      match /users/{uid} {
+        // lecture: l'utilisateur ne lit que SON propre document
+        allow read: if request.auth != null && request.auth.uid == uid && belongsToOrg(orgId);
+        // écriture du profil par le client: non (on fera ça via outils/admin si besoin)
+        allow write: if false;
+      }
+
+      // === Profils chercheurs ===
+      match /researchers/{rid} {
+        // lecture: le chercheur lit uniquement son propre profil, admin lit tous
+        allow read: if (request.auth != null && belongsToOrg(orgId) && request.auth.uid == resource.data.uid)
+                     || hasRoleFor(orgId, "admin");
+        // écriture: le chercheur ne modifie que son profil
+        allow write: if request.auth != null
+                      && belongsToOrg(orgId)
+                      && request.auth.uid == resource.data.uid;
+      }
+
+      // === Soumissions chercheurs ===
+      match /research_submissions/{sid} {
+        // création par tout utilisateur authentifié avec rôle researcher dans l'org
+        allow create: if request.auth != null && hasRoleFor(orgId, "researcher");
+
+        // lecture: le chercheur lit ses propres soumissions; lab_tech et admin lisent toutes
+        allow read: if (request.auth != null && belongsToOrg(orgId) && request.auth.uid == resource.data.uid)
+                     || hasRoleFor(orgId, "lab_tech")
+                     || hasRoleFor(orgId, "admin");
+
+        // mise à jour: par le chercheur uniquement si statut encore pending et sur sa propre soumission
+        //               lab_tech et admin peuvent mettre à jour quel que soit le statut
+        allow update: if (request.auth != null
+                          && belongsToOrg(orgId)
+                          && hasRoleFor(orgId, "researcher")
+                          && request.auth.uid == resource.data.uid
+                          && request.resource.data.status == "pending")
+                       || hasRoleFor(orgId, "lab_tech")
+                       || hasRoleFor(orgId, "admin");
+
+        // suppression: uniquement par admin
+        allow delete: if hasRoleFor(orgId, "admin");
+      }
+    }
+
+    // === Garde-fou global ===
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ====== Fonctions utilitaires ======
+    function userDoc(orgId) {
+      return get(/databases/$(database)/documents/orgs/$(orgId)/users/$(request.auth.uid));
+    }
+
+    function belongsToOrg(orgId) {
+      return request.auth != null &&
+             userDoc(orgId).data.orgId == orgId;
+    }
+
+    function isLabTechFor(orgId, labId) {
+      return request.auth != null
+        && userDoc(orgId).data.orgId == orgId
+        && userDoc(orgId).data.labs.hasAny([labId])   // l'utilisateur est rattaché à ce lab
+        && userDoc(orgId).data.roles.hasAny(["lab_tech"]);
+    }
+
+    function hasRoleFor(orgId, role) {
+      return request.auth != null
+        && userDoc(orgId).data.orgId == orgId
+        && userDoc(orgId).data.roles.hasAny([role]);
+    }
+  }
+}

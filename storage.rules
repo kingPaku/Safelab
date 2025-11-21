@@ -1,0 +1,29 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Helper: lire le profile Firestore du user
+    function userDoc(orgId) {
+      return firestore.get(/databases/(default)/documents/orgs/$(orgId)/users/$(request.auth.uid));
+    }
+
+    function isLabTechFor(orgId, labId) {
+      return request.auth != null
+        && userDoc(orgId).data.orgId == orgId
+        && userDoc(orgId).data.labs.hasAny([labId])
+        && userDoc(orgId).data.roles.hasAny(["lab_tech"]);
+    }
+
+    // Chemin logique conseillé: /imports/{orgId}/{labId}/{filename}
+    match /imports/{orgId}/{labId}/{fileName} {
+      // lecture: tout user rattaché à l'org
+      allow read: if request.auth != null && userDoc(orgId).data.orgId == orgId;
+      // écriture: seulement le lab_tech de ce lab
+      allow write: if isLabTechFor(orgId, labId);
+    }
+
+    // Garde-fou
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
