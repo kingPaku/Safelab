@@ -1,17 +1,22 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility that Flutter provides. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
 import 'package:flutter_test/flutter_test.dart';
-
-import 'package:safelab/main.dart';
+import 'package:safelab/services/crypto_util.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(MyApp());
+  test('AES-GCM chiffre et dechiffre un texte', () {
+    final key = CryptoUtil.deriveKey('secret-org');
+    final ciphertext = CryptoUtil.encryptAesGcm('bonjour', key);
+
+    expect(ciphertext['algo'], 'AES-GCM');
+    expect(ciphertext['nonce'], isNotEmpty);
+    expect(ciphertext['data'], isNotEmpty);
+    expect(CryptoUtil.decryptAesGcm(ciphertext, key), 'bonjour');
+  });
+
+  test('deriveKey est deterministe et produit 32 octets', () {
+    final keyA = CryptoUtil.deriveKey('secret-org');
+    final keyB = CryptoUtil.deriveKey('secret-org');
+
+    expect(keyA, keyB);
+    expect(keyA, hasLength(32));
   });
 }

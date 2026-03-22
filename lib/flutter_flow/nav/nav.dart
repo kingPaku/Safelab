@@ -8,7 +8,6 @@ import '/auth/base_auth_user_provider.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 
 import '/index.dart';
-import 'package:go_router/go_router.dart';
 import '/pages/force_change_password.dart';
 import '/pages/chercheur_widget/para_chercheur/edit_profile_widget.dart';
 import '/pages/chercheur_widget/espace_chercheur/mes_collectes_widget.dart';

@@ -1122,7 +1122,11 @@ class _NouvellCollecteWidgetState extends State<NouvellCollecteWidget> {
                                   return;
                                 }
 
-                                final Position pos = await Geolocator.getCurrentPosition(desiredAccuracy: LocationAccuracy.high);
+                                final Position pos = await Geolocator.getCurrentPosition(
+                                  locationSettings: const LocationSettings(
+                                    accuracy: LocationAccuracy.high,
+                                  ),
+                                );
                                 String address = '${pos.latitude.toStringAsFixed(5)}, ${pos.longitude.toStringAsFixed(5)}';
                                 try {
                                   final List<geocoding.Placemark> placemarks = await geocoding.placemarkFromCoordinates(pos.latitude, pos.longitude);

@@ -9,6 +9,11 @@ firebase-debug.*.log*
 
 # Firebase cache
 .firebase/
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+ios/Flutter/ephemeral/
 
 # Firebase config
 
