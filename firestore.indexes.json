@@ -18,7 +18,7 @@
         { "fieldPath": "window.start", "order": "ASCENDING" },
         { "fieldPath": "window.end", "order": "ASCENDING" }
       ]
-    }
+    },
     {
       "collectionGroup": "research_submissions",
       "queryScope": "COLLECTION",

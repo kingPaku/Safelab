@@ -3,7 +3,6 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
-import 'package:go_router/go_router.dart';
 import '/index.dart';
 import '/auth/firebase_auth/auth_util.dart';
 import '/flutter_flow/form_field_controller.dart';
@@ -609,7 +608,7 @@ class _ParaChercheurWidgetState extends State<ParaChercheurWidget> {
                                         ),
                                   ),
                                   tileColor: Colors.transparent,
-                                  activeColor:
+                                  activeThumbColor:
                                       FlutterFlowTheme.of(context).primary,
                                   dense: false,
                                   controlAffinity:
@@ -648,7 +647,7 @@ class _ParaChercheurWidgetState extends State<ParaChercheurWidget> {
                                         ),
                                   ),
                                   tileColor: Colors.transparent,
-                                  activeColor:
+                                  activeThumbColor:
                                       FlutterFlowTheme.of(context).primary,
                                   dense: false,
                                   controlAffinity:
@@ -687,7 +686,7 @@ class _ParaChercheurWidgetState extends State<ParaChercheurWidget> {
                                         ),
                                   ),
                                   tileColor: Colors.transparent,
-                                  activeColor:
+                                  activeThumbColor:
                                       FlutterFlowTheme.of(context).primary,
                                   dense: false,
                                   controlAffinity:

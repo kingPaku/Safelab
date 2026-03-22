@@ -706,7 +706,7 @@ class _ExportationPageWidgetState extends State<ExportationPageWidget> {
                                   safeSetState(
                                       () => _model.switchValue1 = newValue);
                                 },
-                                activeColor:
+                                activeThumbColor:
                                     FlutterFlowTheme.of(context).primary,
                                 activeTrackColor:
                                     FlutterFlowTheme.of(context).accent1,
@@ -794,7 +794,7 @@ class _ExportationPageWidgetState extends State<ExportationPageWidget> {
                                   safeSetState(
                                       () => _model.switchValue2 = newValue);
                                 },
-                                activeColor:
+                                activeThumbColor:
                                     FlutterFlowTheme.of(context).primary,
                                 activeTrackColor:
                                     FlutterFlowTheme.of(context).accent1,
@@ -882,7 +882,7 @@ class _ExportationPageWidgetState extends State<ExportationPageWidget> {
                                   safeSetState(
                                       () => _model.switchValue3 = newValue);
                                 },
-                                activeColor:
+                                activeThumbColor:
                                     FlutterFlowTheme.of(context).primary,
                                 activeTrackColor:
                                     FlutterFlowTheme.of(context).accent1,
